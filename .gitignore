@@ -1,0 +1,21 @@
+# Nunca subir insumos del reto, llaves ni descargas GPS.
+/insumos_privados/
+/CSV/
+*.xlsx
+*.zip
+*.json
+*.key
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+*.log
+
+# Evita incluir los prototipos originales con datos incorporados.
+*.html
+!index.html
+
+# Los únicos CSV versionables son los dos entregables.
+*.csv
+!predicciones/*.csv

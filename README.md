@@ -74,7 +74,6 @@ y deja los dos entregables en `predicciones/`.
 La interfaz se puede abrir localmente con `index.html`; necesita Internet
 para cargar sus bibliotecas visuales desde CDN. Es una **demo sintética**,
 no un sistema de cobranza conectado a datos privados en producción.
-Ver [`DEMO.md`](DEMO.md) para un guion breve.
 
 ## Uso responsable
 
